@@ -52,7 +52,7 @@ export function ProductsMegaMenu({
 
           <div className=" flex items-start justify-between gap-8">
 
-            <p className="max-w-3xl text-muted-foreground leading-7">
+            <p className="max-w-2xl text-muted-foreground leading-7">
               We empower businesses with scalable digital products,
               streamlining operations, simplifying workflows, and
               improving customer experiences.
@@ -91,7 +91,7 @@ export function ProductsMegaMenu({
 
           <div className="space-y-4">
 
-            <p className="text-muted-foreground leading-7">
+            <p className="text-muted-foreground max-w-lg leading-7">
               "Working with our team was fantastic. Their expertise
               in Next.js, React and backend development significantly
               improved our project. Highly recommended!"
@@ -114,26 +114,25 @@ export function ProductsMegaMenu({
 
 
           <div className="flex items-center justify-between">
+<div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+  <div className="max-w-xl">
+    <h3 className="text-lg lg:text-xl font-semibold text-accent">
+      Let's Build Your Next Project Together
+    </h3>
 
-            <div>
-              <h3 className="text-xl font-semibold text-orange-500">
-                Let's Build Your Next Project Together
-              </h3>
+    <p className="mt-2 text-muted-foreground">
+      With over 1000 tech experts, we're ready to discuss your project.
+    </p>
+  </div>
 
-              <p className="mt-2 text-muted-foreground">
-                With over 1000 tech experts, we're ready to discuss
-                your project.
-              </p>
-            </div>
-              
-         <Link
-  href={ROUTES.contact}
-     onClick={onClose}
-  className="inline-flex h-10 items-center justify-center rounded-lg bg-dark-surface px-6 text-white"
->
-  Schedule a Call
-</Link>
-              
+  <Link
+    href={ROUTES.contact}
+    onClick={onClose}
+    className="inline-flex h-10 w-fit items-center justify-center rounded-lg bg-dark-surface px-6 text-white"
+  >
+    Schedule a Call
+  </Link>
+</div>
 
           </div>
 

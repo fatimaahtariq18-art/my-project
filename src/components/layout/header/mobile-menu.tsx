@@ -34,7 +34,7 @@ useEffect(() => {
   };
 }, [open]);
   return (
-    <div className="lg:hidden">
+    <div className="lg:hidden md:hidden">
       <button
         type="button"
         aria-label="Toggle menu"
@@ -104,7 +104,7 @@ useEffect(() => {
     <button
   onClick={() => toggleItem(item.label)}
   className={cn(
-    "flex w-full gap-2 items-center py-4 text-left text-xl font-medium transition-colors",
+    "flex w-full gap-2 items-center py-4 text-left text-xl font-medium transition-colors cursor-pointer",
     openItem === item.label
       ? "text-accent underline underline-offset-8"
       : "text-foreground hover:text-accent"

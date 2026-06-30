@@ -14,44 +14,24 @@ type Props = {
 };
 
 export function EngagementModelsSection({ models }: Props) {
-  const pathname = usePathname();
   const [activeIndex, setActiveIndex] = useState(0);
+useEffect(() => {
+  const hash = window.location.hash.replace("#", "");
 
-  useEffect(() => {
-    const syncHash = () => {
-      const hash = window.location.hash.replace("#", "");
+  const index = models.findIndex(
+    (model) => model.slug === hash
+  );
 
-      const index = models.findIndex(
-        (model) => model.slug === hash
-      );
-
-      if (index >= 0) {
-        setActiveIndex(index);
-      } else {
-        setActiveIndex(0);
-      }
-    };
-
-    syncHash();
-
-    window.addEventListener("hashchange", syncHash);
-
-    return () => {
-      window.removeEventListener("hashchange", syncHash);
-    };
-  }, [models, pathname]);
+  if (index >= 0) {
+    setActiveIndex(index);
+  }
+}, [models]);
 
   const active = models[activeIndex];
 
   const handleTabClick = (index: number) => {
-    setActiveIndex(index);
-
-    window.history.replaceState(
-      null,
-      "",
-      `/engagement-models#${models[index].slug}`
-    );
-  };
+  setActiveIndex(index);
+};
 
   return (
     <Section id="engagement-models">

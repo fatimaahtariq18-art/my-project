@@ -22,14 +22,16 @@ function MegaMenuShell({
   return (
     <Card
       className="
-      w-[1100px]
-      h-[510px]
+      lg:h-[515px]
+         w-[85vw]
+       max-w-[1100px]
       overflow-hidden
       rounded-2xl
       bg-gradient-to-t
       from-background/90
       to-background
       shadow-2xl
+      top-0
     "
     >
       {children}
@@ -219,7 +221,7 @@ export function Header() {
 
         <div
           ref={menuRef}
-          className="relative hidden lg:block"
+          className="relative hidden md:block"
         >
           <nav className="flex items-center gap-8">
             {mainNavigation.map((item) => (

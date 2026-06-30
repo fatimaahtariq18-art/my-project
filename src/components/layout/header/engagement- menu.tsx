@@ -24,7 +24,7 @@ export function EngagementMegaMenu({
                  const engagement = eng.find(
                 (e) => e.title === product.label
                  );
-                 console.log({engagement})
+                 console.log(product.href)
               return (
                 <Link
                   key={product.href}
