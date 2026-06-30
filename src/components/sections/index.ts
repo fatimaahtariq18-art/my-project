@@ -1,0 +1,13 @@
+export { HeroSection } from "./hero";
+export { TrustBarSection } from "./trust-bar";
+export { ServicesGridSection } from "./services-grid";
+export {TechStackSection} from "./tech-stack";
+export { CtaBannerSection } from "./cta-banner";
+export { TechTechnologies } from "./technologies";
+export {ModelsSection } from "./models";
+export { LeadershipBannerSection } from "./leadership-banner";
+export { IndustriesSection } from "./industries";
+export {BusinessModelSection} from "./business-model";
+export {TestimonialsSection} from "./testimonials";
+export {QuestionAnswerSection} from "./question-answer";
+export {PrivacySection} from "./privacy";

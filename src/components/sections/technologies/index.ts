@@ -1,0 +1,1 @@
+export {TechTechnologies} from "./tech-technologies";
