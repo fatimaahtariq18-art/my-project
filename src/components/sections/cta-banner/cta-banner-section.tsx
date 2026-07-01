@@ -15,8 +15,8 @@ export function CtaBannerSection({
 }: CtaBannerSectionProps) {
   return (
       <Container className="relative" size="narrow">
-       <ScrollReveal className="cursor-pointer hover:scale-110 transition-tranform duration-300 mx-auto max-w-3xl overflow-hidden py-10 md:py-15">
-  <div className="flex items-center justify-center gap-4 text-primary-foreground">
+       <ScrollReveal className="cursor-pointer hover:scale-110 transition-transform duration-300 mx-auto max-w-3xl overflow-hidden py-10 md:py-16">
+  <div className="flex flex-col items-center justify-center gap-4 text-primary-foreground sm:flex-row">
     <Link
       href={ROUTES.contact}
       className="group text-center text-2xl font-bold tracking-tight md:text-5xl lg:text-6xl"

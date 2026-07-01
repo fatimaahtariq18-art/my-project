@@ -24,7 +24,7 @@ export function PrivacySection({ privacysec }: PrivacySectionProps) {
                 {p.title}
               </h2>
 
-              <p className="mt-3 text-md leading-8 text-muted-foreground">
+              <p className="mt-3 text-base leading-8 text-muted-foreground">
                 {p.description}
               </p>
             </div>

@@ -4,10 +4,10 @@ import Image from "next/image";
 export function ServicePageGridSection() {
   return (
     <Section>
-    <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[minmax(0,1fr)_420px] lg:items-start">
+    <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[minmax(0,1fr)_420px] xl:grid-cols-[minmax(0,1fr)_520px] lg:items-start">
       <div className="grid gap-6">
 
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-6 lg:grid-cols-2 xl:gap-8">
 
           <Card className="rounded-3xl border border-border bg-muted/40 p-8 shadow-sm  transition">
             <div className="relative flex h-12 w-12 items-center justify-center rounded-full border">
@@ -67,7 +67,7 @@ export function ServicePageGridSection() {
 
         <div className="flex h-full flex-col justify-between">
 
-   <div className="relative flex h-15 w-15 items-center justify-center rounded-full border">
+   <div className="relative flex h-14 w-14 items-center justify-center rounded-full border">
   <Image
     src="/images/services/quality-security.svg"
     alt="Img"
@@ -82,11 +82,11 @@ export function ServicePageGridSection() {
               Quality & Security First
             </h3>
 
-            <p className="mt-6 lg:text-lg text:sm text-white/90">
+            <p className="mt-6 lg:text-lg text-sm text-white/90">
              We embed rigorous QA testing, performance checks, and strict security standards into every solution, minimizing risks and maximizing trust.
             </p>
 
-            <p className="mt-4 lg:text-lg text:sm text-white/70">
+            <p className="mt-4 lg:text-lg text-sm text-white/70">
 Beyond launch, we combine continuous monitoring and enterprise-grade security to ensure your systems remain reliable, compliant, and fully protected.
             </p>
        

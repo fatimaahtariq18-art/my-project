@@ -2,45 +2,12 @@
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import { Section, Heading, Card } from "@/components/ui";
-
+import { steps} from "@/content/enagement-models";
 type Step = {
   title: string;
   description: string;
   icon: string;
 };
-
-const steps: Step[] = [
-  {
-    title: "Discovery & Agreement",
-    description:
-      "We understand needs, finalize requirements, and align on project terms.",
-    icon: "/images/engagement/DISCOVERY & AGREEMENT.svg",
-  },
-  {
-    title: "Strategy & Preparation",
-    description:
-      "We map out the project plan and assemble the right team to execute it.",
-    icon: "/images/engagement/Strategy & Preparation.svg",
-  },
-  {
-    title: "Development & Building",
-    description:
-      "We build your solution using best practices and cutting-edge technology.",
-    icon: "/images/engagement/Development & Building.svg",
-  },
-  {
-    title: "Testing & Deployment",
-    description:
-      "We rigorously test for quality and seamlessly integrate into your environment.",
-    icon: "/images/engagement/Testing & Deployment.svg",
-  },
-  {
-    title: "Launch & Support",
-    description:
-      "We go live and provide ongoing maintenance to keep everything running smoothly.",
-    icon: "/images/engagement/Launch & Support.svg",
-  },
-];
 
 export function ProcessSection() {
   return (
@@ -51,7 +18,7 @@ export function ProcessSection() {
         className="mb-16"
       />
 
-      <div className="grid grid-cols-2 lg:grid-cols-5 gap-10 relative">
+      <div className="grid grid-cols-1 gap-12 lg:grid-cols-5 lg:gap-10 relative">
 
         {steps.map((step, index) => {
           const isTop = index % 2 === 0;

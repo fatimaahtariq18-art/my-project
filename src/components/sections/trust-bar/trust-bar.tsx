@@ -25,14 +25,14 @@ export function TrustBarSection({ awards, clientLogos }: TrustBarSectionProps) {
   return (
     <section className="border-b border-dark-border bg-background pb-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <p className="mb-6 text-center text-xs font-semibold uppercase tracking-[0.2em] text-foreground/70">
+        <p className="mb-6 text-center text-sm font-semibold uppercase tracking-[0.2em] text-foreground/70">
           Trusted by leading companies across Australia
         </p>
         <div className="mb-10 flex flex-wrap items-center justify-center gap-6 md:gap-10">
           {awards.map((award) => (
             <div
               key={award.award}
-              className="flex text:lg items-center rounded-lg  px-6 md:text-2xl font-medium text-foreground"
+              className="flex text-xl items-center rounded-lg px-6 md:text-4xl font-medium text-foreground"
             >
               <Counter target={award.num} />
               <h2>{award.award}</h2>
@@ -42,11 +42,11 @@ export function TrustBarSection({ awards, clientLogos }: TrustBarSectionProps) {
       </div>
       {clientLogos && clientLogos.length > 0 && (
       <Marquee duration={30} className="py-2">
-        <div className="flex gap-10">
+        <div className="flex gap-5">
           {clientLogos.map((l) => (
             <div
   key={l.logo}
-  className="flex w-full sm:w-60 h-20 sm:h-24 items-center justify-center px-3"
+  className="flex w-full lg:w-50 h-20 lg:h-24 items-center justify-center px-3"
 >
   <Link
     href={l.href}
@@ -57,9 +57,9 @@ export function TrustBarSection({ awards, clientLogos }: TrustBarSectionProps) {
     <Image
       src={l.logo}
       alt={l.client}
-      width={200}
-      height={200}
-      className="w-auto max-w-[140px] sm:max-w-[180px] h-auto object-contain transition-transform duration-300 hover:scale-105"
+      width={400}
+      height={400}
+      className="w-auto max-w-[140px]  h-auto object-contain transition-transform duration-300 hover:scale-105"
     />
   </Link>
 </div>

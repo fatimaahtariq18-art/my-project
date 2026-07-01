@@ -20,30 +20,28 @@ export function ProcessTimelineSection({step,title}:ProcessTimelineSectionProps)
         />
 
         <div className="relative">
-          <div className="grid lg:gap-8 gap-4 lg:grid-cols-3 grid-cols-2 relative">
+          <div className="grid grid-cols-1 lg:gap-4 grid-cols-2 lg:grid-cols-3  relative">
 
-        
-            <div className="hidden lg:block absolute left-0 right-0 top-1/2 border-t border-dashed border-border opacity-60" />
+            <div className="hidden xl:block absolute left-0 right-0 top-1/2 border-t border-dashed border-border opacity-60" />
 
             {step.map((s) => (
-               <div className="relative"key={s.number}>
-      <div className="rounded-2xl p-2 md:p-4 lg:p-6 backdrop-blur-md transition-all duration-300">
+              <div className="relative" key={s.number}>
+                <div className="rounded-2xl p-4 md:p-5 lg:p-6 xl:p-8 backdrop-blur-md transition-all duration-300 min-h-[260px] xl:min-h-[300px]">
 
-        <div className="flex items-center gap-4 mb-5">
-          <div className="flex lg:h-14 lg:w-14 w-10 h-10 items-center justify-center rounded-full border border-border/50   text:sm lg:text-lg font-semibold text-white  transition">
-            {s.number}
-          </div>
+                  <div className="flex items-center gap-4 mb-5">
+                    <div className="flex h-10 w-10 lg:h-14 lg:w-14 items-center justify-center rounded-full border border-border/50 text-sm lg:text-lg font-semibold text-white transition">
+                      {s.number}
+                    </div>
 
-          <h3 className="text-lg font-semibold text-white">
-            {s.title}
-          </h3>
-        </div>
-        <p className="text-sm leading-relaxed text-white/70">
-          {s.description}
-        </p>
-      </div>
-    </div>
-              
+                    <h3 className="text-lg font-semibold text-white lg:text-xl">
+                      {s.title}
+                    </h3>
+                  </div>
+                  <p className="text-sm leading-relaxed text-white/70 lg:text-base">
+                    {s.description}
+                  </p>
+                </div>
+              </div>
             ))}
           </div>
 

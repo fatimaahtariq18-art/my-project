@@ -19,7 +19,7 @@ export function CustomerOutcomeSection({ outcomes }: CustomerOutcomeSectionProps
       />
 
    
-      <div className="grid grid-cols lg:grid-cols-3">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {outcomes.map((outcome, index) => (
           
                       
@@ -40,7 +40,7 @@ export function CustomerOutcomeSection({ outcomes }: CustomerOutcomeSectionProps
     {outcome.title}
   </h3>
 </div>  
-              <p className="mt-3 text-md leading-relaxed text-foreground/80">
+              <p className="mt-3 text-base leading-relaxed text-foreground/80">
                 {outcome.description}
               </p>
             </div>

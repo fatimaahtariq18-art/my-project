@@ -31,7 +31,7 @@ function MegaMenuShell({
       from-background/90
       to-background
       shadow-2xl
-      top-0
+      top-full
     "
     >
       {children}

@@ -6,6 +6,7 @@ import { Heading } from "@/components/ui/heading";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/shared";
 import { ROUTES } from "@/lib/constants";
 import type { Service } from "@/types";
+import { Card } from "@/components/ui/card/card";
 
 const serviceIcons: Record<string, string> = {
   "web-development": "💻",
@@ -32,7 +33,7 @@ export function ServicesGridSection({ services }: ServicesGridSectionProps) {
         />
       </ScrollReveal>
 
-      <StaggerContainer className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <StaggerContainer className="mx-auto grid max-w-7xl gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:gap-6">
         {services.map((service) => (
           <StaggerItem key={service.slug}>
             <Link

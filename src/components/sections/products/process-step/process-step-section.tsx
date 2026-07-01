@@ -50,11 +50,11 @@ export function ProcessStepSection({
       </div>
 
       {/* WRAPPER */}
-      <div className="relative mx-auto max-w-5xl">
+      <div className="relative mx-auto max-w-6xl px-4 xl:px-0">
 
         {/* SVG CONNECTORS */}
         <svg
-          className="pointer-events-none absolute inset-0 hidden h-full w-full lg:block"
+          className="pointer-events-none absolute inset-0 hidden h-full w-full md:block lg:block"
           viewBox="0 0 1000 1150"
           fill="none"
           preserveAspectRatio="none"
@@ -109,10 +109,10 @@ export function ProcessStepSection({
                 className={cn(
                   "flex items-center",
                   index % 2 === 0 ? "justify-start" : "justify-end",
-                  index === 0 ? "mt-0" : "mt-5 lg:-mt-15"
+                  index === 0 ? "mt-0" : "mt-5 lg:-mt-12"
                 )}
               >
-                <div className="w-full max-w-[25rem]">
+                <div className="w-full max-w-[27rem]">
                   <Card
                     className={cn(
                       "border shadow-sm",
@@ -126,7 +126,7 @@ export function ProcessStepSection({
                       {/* STEP BADGE */}
                       <div
                         className={cn(
-                          "flex w-10 shrink-0 items-center justify-center rounded-full py-13",
+                          "flex h-[160px] w-12 shrink-0 items-center justify-center rounded-full",
                           isAccent ? "bg-accent" : "bg-dark"
                         )}
                       >
@@ -142,7 +142,7 @@ export function ProcessStepSection({
                         <div className="mb-2 flex items-center gap-2">
                           <div
                             className={cn(
-                              "flex h-13 w-13 items-center justify-center rounded-full",
+                              "flex h-12 w-12 items-center justify-center rounded-full",
                               isAccent
                                 ? "bg-accent/30"
                                 : "bg-dark/10"
@@ -177,7 +177,7 @@ export function ProcessStepSection({
                                 )}
                               />
 
-                              <span className="leading-snug text-foreground/80">
+                              <span className="leading-snug text-foreground/80 text-xs lg:text-sm">
                                 {point}
                               </span>
                             </li>

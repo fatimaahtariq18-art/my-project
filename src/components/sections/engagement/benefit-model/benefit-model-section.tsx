@@ -1,28 +1,7 @@
 import Image from "next/image";
 import { Section, Heading, Card, Button } from "@/components/ui";
 import { ROUTES } from "@/lib/constants";
-
-const benefits = [
-  {
-    icon: "/images/engagement/consistent-quality-assurance.svg",
-    title: "Consistent Quality Assurance",
-    description:
-      "Quality is maintained through defined processes, reviews, and testing at every stage, ensuring dependable outcomes and reduced operational risk.",
-  },
-  {
-    icon: "/images/engagement/faster-time -to-market.svg",
-    title: "Faster Time to Market",
-    description:
-      "We streamline development workflows and optimise delivery cycles to help you launch faster while maintaining quality.",
-  },
-  {
-    icon: "/images/engagement/flexible-resource-allocation.svg",
-    title: "Future-Ready Solutions",
-    description:
-      "Our systems are designed to evolve with your business through scalable architecture, integrations, and continuous improvements.",
-  },
-];
-
+import { benefits } from "@/content/enagement-models";
 export  function BenefitModelSection() {
   return (
     <Section>
@@ -51,7 +30,7 @@ export  function BenefitModelSection() {
         </Button>
       </div>
 
-      <div className="grid gap-16 lg:grid-cols-[1.05fr_0.95fr] items-center">
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.05fr_0.95fr] items-center">
 
         <div className="relative mx-auto w-full max-w-[620px]">
 
@@ -123,11 +102,11 @@ export  function BenefitModelSection() {
                 </div>
 
                 <div>
-                  <h3 className="lg:text-2xl text-lg font-bold">
+                  <h3 className="lg:text-3xl text-lg font-bold">
                     {item.title}
                   </h3>
 
-                  <p className="mt-2 text-base leading-8 text-muted-foreground">
+                  <p className="mt-2 lg:text-lg text-sm text-base leading-8 text-muted-foreground">
                     {item.description}
                   </p>
                 </div>

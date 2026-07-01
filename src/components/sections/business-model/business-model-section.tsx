@@ -30,7 +30,7 @@ export function BusinessModelSection({ segments }: BusinessModelSectionProps) {
           <ScrollReveal key={segment.title} delay={i * 0.1}>
             <div className="group h-full rounded-2xl border border-border bg-background p-8 transition-all duration-500 hover:-translate-y-1 hover:border-accent/30 hover:shadow-xl hover:shadow-accent/10">
               <h3 className="text-xl font-bold">{segment.title}</h3>
-              <p className="mt-4 text-sm leading-relaxed text-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-foreground">
                 {segment.description}
               </p>
             </div>
@@ -63,7 +63,7 @@ export function BusinessModelSection({ segments }: BusinessModelSectionProps) {
   fill="none"
   stroke="currentColor"
   strokeWidth="2"
-  className="h-5 w-5 md:h-6 md:w-6 group-hover:rotate-45 ml-1 transition-transform duration-300 transition-transform duration-300"
+  className="h-5 w-5 md:h-6 md:w-6 group-hover:rotate-45 ml-1 transition-transform duration-300"
 >
   <circle cx="12" cy="12" r="10" />
   <path d="M9 15L15 9" />

@@ -3,15 +3,15 @@ import Image from "next/image";
 export function OutcomesSection() {
   return (
     <section className="overflow-hidden lg:py-14">
-  <div className=" lg:max-w-7xl flex flex-col md:flex-row items-stretch lg:min-h-[600px]">
+  <div className=" flex max-w-7xl flex-col md:flex-row items-stretch gap-8 px-4 lg:px-0 lg:min-h-[600px]">
       {/* MOBILE HEADING */}
-<div className="md:hidden px-4  text-foreground">
+<div className="md:hidden px-4 text-foreground">
   <h2 className="text-3xl font-bold leading-tight">
     Solutions Aligned To Outcomes
   </h2>
 </div>
         {/* LEFT SIDE */}
-        <div className="relative flex-[1.1] hidden md:flex items-center md:p-16 lg:p-24">
+        <div className="relative flex-[1.1] hidden md:flex items-center md:p-16 lg:p-24 xl:p-28">
 
           {/* BACKGROUND SVG */}
           <div className="absolute inset-0 z-0">

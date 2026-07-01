@@ -30,7 +30,7 @@ const right = questions.slice(mid);
 >
   <summary className="flex cursor-pointer items-center gap-3 font-semibold text-foreground">
 
-    <span className="relative flex h-6 w-6 items-center justify-center text-xl font-bold bg-muted rounded-full">
+    <span className="relative flex h-6 w-6 items-center justify-center text-xl font-bold bg-dark/10 rounded-full">
       <span className="group-open:hidden text-foreground">+</span>
       <span className="hidden group-open:inline text-foreground">−</span>
     </span>
@@ -44,7 +44,7 @@ const right = questions.slice(mid);
 </details>
         ))}
       </div>
-      <div className="space-y-4 md:gap-12">
+      <div className="space-y-4 lg:gap-15">
         {right.map((q) => (
           <details
   key={q.ques}
@@ -52,7 +52,7 @@ const right = questions.slice(mid);
 >
   <summary className="flex cursor-pointer items-center gap-3 font-semibold text-foreground">
 
-    <span className="relative flex h-6 w-6 items-center justify-center text-xl font-bold bg-muted rounded-full">
+    <span className="relative flex h-6 w-6 items-center justify-center text-xl font-bold bg-dark/10 rounded-full">
       <span className="group-open:hidden text-foreground">+</span>
       <span className="hidden group-open:inline text-foreground">−</span>
     </span>

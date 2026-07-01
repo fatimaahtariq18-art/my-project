@@ -14,7 +14,7 @@ const backgrounds = {
 
 export function Section({
   className,
-  containerSize = "default",
+  containerSize = "wide",
   background = "default",
   children,
   ...props

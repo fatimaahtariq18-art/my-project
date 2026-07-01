@@ -16,18 +16,22 @@ export function EngagementGallerySection({gallerie}:EngagementGallerySectionProp
         className="mb-12"
       />
     <div className="relative overflow-hidden hidden lg:flex">
-  <Marquee duration={40} className="py-4">
-  <div className="flex gap-4">
+  <Marquee duration={70} className="py-4">
+  <div className="flex gap-4 xl:gap-6">
     {gallerie.map((item) => (
       <Card
         key={item.title}
         className="
           group
           relative
-          lg:w-[320px]
-          lg:h-[450px]
-          h-[300]
-          w-[300]
+          w-[280px]
+          h-[320px]
+          sm:w-[320px]
+          sm:h-[360px]
+          lg:w-[340px]
+          lg:h-[400px]
+          xl:w-[380px]
+          xl:h-[520px]
           flex-shrink-0
           overflow-hidden
           rounded-xl

@@ -99,20 +99,7 @@ description:"Beyond immediate delivery, our engagement models are structured to 
 ];
 export const pic=[
   "/images/engagement/pic1.avif","/images/engagement/pic2.avif","/images/engagement/pic3.avif","/images/engagement/pic4.avif",];
-  export const benefits=[
-    {
-      title:"Consistent Quality Assurance",
-      des:"Quality is maintained through defined processes, reviews, and testing at every stage, ensuring dependable outcomes and reduced operational risk.",
-    },
-    {
-      title:"Faster Time to Market",
-      des:"We streamline our workflows and optimize customer software delivery cycles to help you launch faster, keeping your business one step ahead of the competition.",
-    },
-    {
-      title:"Future-Ready Solutions",
-      des:"Systems are designed to evolve with business goals, supporting new features, integrations, and growth over time.",
-    }
-  ];
+
 export const gallery:Gallery[] = [
   {
     num:"01",
@@ -207,5 +194,58 @@ export const engamentfaqs:engagementFaqs[] = [
     ques: "How much does it cost to hire a developer from Technaz?",
     ans:
       "The cost varies based on the developer's expertise, technology stack, project complexity, and engagement model. Contact our team for a customized quote tailored to your business requirements and project objectives.",
+  },
+];
+export const steps= [
+  {
+    title: "Discovery & Agreement",
+    description:
+      "We understand needs, finalize requirements, and align on project terms.",
+    icon: "/images/engagement/DISCOVERY & AGREEMENT.svg",
+  },
+  {
+    title: "Strategy & Preparation",
+    description:
+      "We map out the project plan and assemble the right team to execute it.",
+    icon: "/images/engagement/Strategy & Preparation.svg",
+  },
+  {
+    title: "Development & Building",
+    description:
+      "We build your solution using best practices and cutting-edge technology.",
+    icon: "/images/engagement/Development & Building.svg",
+  },
+  {
+    title: "Testing & Deployment",
+    description:
+      "We rigorously test for quality and seamlessly integrate into your environment.",
+    icon: "/images/engagement/Testing & Deployment.svg",
+  },
+  {
+    title: "Launch & Support",
+    description:
+      "We go live and provide ongoing maintenance to keep everything running smoothly.",
+    icon: "/images/engagement/Launch & Support.svg",
+  },
+];
+
+export const benefits = [
+  {
+    icon: "/images/engagement/consistent-quality-assurance.svg",
+    title: "Consistent Quality Assurance",
+    description:
+      "Quality is maintained through defined processes, reviews, and testing at every stage, ensuring dependable outcomes and reduced operational risk.",
+  },
+  {
+    icon: "/images/engagement/faster-time -to-market.svg",
+    title: "Faster Time to Market",
+    description:
+      "We streamline development workflows and optimise delivery cycles to help you launch faster while maintaining quality.",
+  },
+  {
+    icon: "/images/engagement/flexible-resource-allocation.svg",
+    title: "Future-Ready Solutions",
+    description:
+      "Our systems are designed to evolve with your business through scalable architecture, integrations, and continuous improvements.",
   },
 ];

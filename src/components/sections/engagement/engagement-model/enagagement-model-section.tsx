@@ -50,7 +50,7 @@ useEffect(() => {
               key={model.slug}
               onClick={() => handleTabClick(index)}
               className={cn(
-                "rounded-xl px-5 py-4 text-left transition-all",
+                "rounded-xl px-5 py-4 text-left lg:text-lg transition-all",
                 activeIndex === index
                   ? "bg-surface shadow-lg"
                   : "bg-background hover:bg-surface"
@@ -80,13 +80,13 @@ useEffect(() => {
                 {active.title}
               </h2>
 
-              <p className="mt-5">
+              <p className="mt-5 text-lg">
                 {active.description}
               </p>
 
               <div className="mt-8 grid gap-8 md:grid-cols-2">
                 <div>
-                  <h4 className="mb-3 font-semibold">
+                  <h4 className="mb-3 text-lg font-semibold">
                     Includes
                   </h4>
 
@@ -98,7 +98,7 @@ useEffect(() => {
                 </div>
 
                 <div>
-                  <h4 className="mb-3 font-semibold">
+                  <h4 className="mb-3 text-lg font-semibold">
                     Best For
                   </h4>
 

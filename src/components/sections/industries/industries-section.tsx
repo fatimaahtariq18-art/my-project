@@ -12,9 +12,9 @@ export function IndustriesSection({ industries }: IndustriesSectionProps) {
   return (
     <section id="industries" className="relative overflow-hidden  bg-[url('/images/logo/background.avif')]  py-20 text-black md:py-28">
       <div className="absolute inset-0  bg-white/20" />
-      <Container className="relative text-center z-10">
+      <Container className="relative mx-auto max-w-6xl text-center z-10">
         <ScrollReveal>
-          <div className="text-3xl font-bold md:text-4xl lg:text-5xl ">
+          <div className="text-3xl font-bold md:text-4xl lg:text-5xl xl:text-6xl">
             <p>We partner with brands in{" "}</p>
             <h1 className="md:pt-10 text-accent"><RotatingText items={industries}/></h1>
           </div>

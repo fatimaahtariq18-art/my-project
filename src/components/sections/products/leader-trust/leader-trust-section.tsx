@@ -8,7 +8,7 @@ type LeaderTrustSectionProps = {
 export function LeaderTrustSection({ features }: LeaderTrustSectionProps ) {
   return (
  <Section className="overflow-hidden bg-gradient-to-r from-background via-dark-surface/10 to-background ">
-        <div className="mb-10 flex flex-col gap-6 lg:flex-row items-center lg:justify-between">
+        <div className="mx-auto flex max-w-7xl flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:px-0 px-4">
   
   <Heading
     eyebrow="WHY US"

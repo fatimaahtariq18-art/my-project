@@ -39,10 +39,10 @@ export function VisionSection({ item }: Props) {
     </svg>
   </Button>
 </div>
-      <div className=" grid grid-cols-2  lg:grid-cols-3 gap-5 lg:pl-20 lg:pr-20 mb-12 ">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:pl-20 lg:pr-20 mb-12">
           {item.map((p)=>(
-       <Card className="p-5  overflow-hidden rounded-2xl  bg-muted/20 border border-dark/20 p-6"hover key={p.title}>
-         <div className=" mb-2 relative flex items-center justify-center rounded-full h-12 w-12 bg-muted group-hover:border group-hover:border-accent-hover ">
+       <Card key={p.title} className="overflow-hidden rounded-2xl bg-muted/20 border border-dark/20 p-6 transition hover:shadow-xl">
+         <div className="mb-2 relative flex items-center justify-center rounded-full h-12 w-12 bg-muted group-hover:border group-hover:border-accent-hover">
            <Image
            src={p.pic}
            alt={p.title}
